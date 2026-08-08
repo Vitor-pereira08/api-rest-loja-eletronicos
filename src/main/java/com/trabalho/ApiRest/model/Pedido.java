@@ -44,8 +44,8 @@ public class Pedido {
         return produtoId;
     }
 
-    public void setProdutoId(Long proditoId) {
-        this.produtoId = proditoId;
+    public void setProdutoId(Long produtoId) {
+        this.produtoId = produtoId;
     }
 
     public Integer getQuantidade() {
